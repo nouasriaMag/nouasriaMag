@@ -13,8 +13,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<p align="center">
-  <img src="./wellimintofinanceyouseelol.gif" alt="Animated candlestick chart" width="100%" />
-</p>
+
+
+https://github.com/user-attachments/assets/c98c4a35-d474-435c-9a49-0db87e2ed60d
+
 
 Finance and math enthusiast, turning data into decisions
